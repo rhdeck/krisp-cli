@@ -1,0 +1,54 @@
+{
+  "name": "@statechange/krisp-cli",
+  "version": "0.1.0",
+  "description": "CLI for Krisp powered by the Krisp MCP server",
+  "type": "module",
+  "bin": {
+    "krisp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "krisp",
+    "mcp",
+    "cli",
+    "meetings",
+    "transcripts",
+    "model-context-protocol"
+  ],
+  "author": "Ray Deck <rhdeck@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rhdeck/krisp-cli.git"
+  },
+  "homepage": "https://github.com/rhdeck/krisp-cli#readme",
+  "bugs": {
+    "url": "https://github.com/rhdeck/krisp-cli/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "open": "^10.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
